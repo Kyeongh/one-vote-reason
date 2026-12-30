@@ -2,7 +2,7 @@
 
 **“왜 저 작품을 골랐을까?”** 데이커 ELO 상호평가에서 사라지던 투표 이유를 모아, 참가자에게는 고칠 점으로, 운영자에게는 평가를 점검할 근거로 돌려주는 서비스 기획입니다.
 
-월간 해커톤 [HUMAN IN THE LOOP](https://daker.ai/public/hackathons/dacon-human-in-the-loop-2026) 1차 서비스 기획서 · [기획서 PDF (15쪽)](proposal.pdf)
+월간 해커톤 [HUMAN IN THE LOOP](https://daker.ai/public/hackathons/dacon-human-in-the-loop-2026) 1차 서비스 기획서 · [기획서 PDF (16쪽)](proposal.pdf)
 
 > **현재 상태: 1차 기획서와 첫 시제품이 있습니다.** 시제품에는 아직 AI를 연결하지 않았고, 새로 쓴 이유는 간단한 규칙으로 판정합니다. 화면 속 제출물과 투표는 모두 가상입니다.
 
