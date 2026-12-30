@@ -2,29 +2,9 @@
 
 **“왜 저 작품을 골랐을까?”** 데이커 ELO 상호평가에서 사라지던 투표 이유를 모아, 참가자에게는 고칠 점으로, 운영자에게는 평가를 점검할 근거로 돌려주는 서비스 기획입니다.
 
-월간 해커톤 [HUMAN IN THE LOOP](https://daker.ai/public/hackathons/dacon-human-in-the-loop-2026) 1차 서비스 기획서 · **[바로 써 보기](https://kyeongh.github.io/one-vote-reason/prototype/)** · [기획서 PDF (16쪽)](proposal.pdf)
+월간 해커톤 [HUMAN IN THE LOOP](https://daker.ai/public/hackathons/dacon-human-in-the-loop-2026) 1차 서비스 기획서 · [기획서 PDF](proposal.pdf)
 
-> **현재 상태: 1차 기획서와 첫 시제품이 있습니다.** 시제품에는 아직 AI를 연결하지 않았고, 새로 쓴 이유는 간단한 규칙으로 판정합니다. 화면 속 제출물과 투표는 모두 가상입니다.
-
-## 시제품 써 보기
-
-![투표, 투표 점검, 피드백 카드 시제품 화면](images/4-prototype.png)
-
-**[여기](https://kyeongh.github.io/one-vote-reason/prototype/)를 누르면 바로 열립니다.** 설치, 로그인, API 키가 필요 없습니다.
-
-내 컴퓨터에서 열려면 이렇게 합니다.
-
-1. **Code → Download ZIP**으로 내려받아 압축을 풉니다.
-2. `prototype` 폴더의 `index.html`을 두 번 눌러 엽니다.
-
-로컬 서버로 열려면 다음을 실행하고 http://localhost:8000 으로 들어갑니다.
-
-```
-cd prototype
-python -m http.server 8000
-```
-
-체험 순서와 시험 방법은 [시제품 안내](prototype/README.md)에 있습니다.
+> **현재 상태: 1차 서비스 기획서입니다.** 화면 속 제출물과 투표는 모두 가상입니다.
 
 ## 어떤 문제인가
 
@@ -75,7 +55,7 @@ AI는 승자를 고르거나 점수를 바꾸지 않습니다. 재평가는 같�
 
 ## 자료와 제작 방법
 
-- 참고 자료 9건의 출처는 기획서 마지막 쪽에 있습니다.
-- 자료 조사, 초안 작성과 보강, 문장 다듬기, 예시 화면과 시제품 제작에 생성형 AI(Claude)를 사용했습니다.
+- 참고 자료 10건의 출처는 기획서 마지막 쪽에 있습니다.
+- 자료 조사, 초안 작성과 보강, 문장 다듬기, 예시 화면 제작에 생성형 AI(Claude)를 사용했습니다.
 - 글꼴은 [Pretendard](https://github.com/orioncactus/pretendard)(SIL Open Font License 1.1)를 사용했습니다.
 - 참가자의 독립 기획이며 데이콘, 데이커의 공식 자료가 아닙니다.
