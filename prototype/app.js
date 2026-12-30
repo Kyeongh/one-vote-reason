@@ -43,7 +43,7 @@ function viewVote() {
   const why = !t?.pick ? '<div class="empty">먼저 A 또는 B를 골라 주세요. 키보드 ← → 로도 고를 수 있습니다.</div>' : `<form class="why" id="why">
     <label for="reason">${t.pick}를 고른 이유를 한 줄로 알려 주세요</label><p class="sub">익명으로 두 제출물의 작성자에게 전달될 수 있어요.</p>
     ${t.ask ? `<div class="ask"><p><span class="tag ai">되묻기</span> ${t.ask}</p><p class="sub">관련 항목을 고르고 아래 이유를 고쳐 써 주세요. 그대로 결정해도 됩니다.</p><div class="row">${Object.entries(criteria).map(([k, c]) => `<button type="button" data-chip="${k}" aria-pressed="${t.chip === k}">${c}</button>`).join('')}</div></div>` : ''}
-    <input type="text" id="reason" maxlength="200" autocomplete="off" value="${esc(t.text || '')}" placeholder="예: 첫 화면에서 할 일이 바로 보여서">
+    <input type="text" id="reason" maxlength="100" autocomplete="off" value="${esc(t.text || '')}" placeholder="예: 첫 화면에서 할 일이 바로 보여서">
     <div class="row end" style="margin-top:12px"><button type="button" data-skip>이유 없이 결정</button><button class="pri" id="send" ${t.text?.trim() ? '' : 'disabled'}>${t.pick}로 결정</button></div></form>`;
   return `${doneLine()}<div class="head"><div><h2>어느 설계서가 더 나은가요?</h2><p class="sub" style="margin:0">가상 대회: 동네 도서관 이용 개선, UX/UI 설계 평가</p></div>
     <div><b>상호평가 ${n + 1} / ${tour.length}</b><div class="steps" aria-hidden="true">${tour.map((_, i) => `<i class="${i <= n ? 'on' : ''}"></i>`).join('')}</div></div></div>
