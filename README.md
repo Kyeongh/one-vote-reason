@@ -77,4 +77,5 @@ AI는 승자를 고르거나 점수를 바꾸지 않습니다. 재평가는 같�
 
 - 참고 자료 9건의 출처는 기획서 마지막 쪽에 있습니다.
 - 자료 조사, 초안 작성과 보강, 문장 다듬기, 예시 화면과 시제품 제작에 생성형 AI(Claude)를 사용했습니다.
+- 글꼴은 [Pretendard](https://github.com/orioncactus/pretendard)(SIL Open Font License 1.1)를 사용했습니다.
 - 참가자의 독립 기획이며 데이콘, 데이커의 공식 자료가 아닙니다.
